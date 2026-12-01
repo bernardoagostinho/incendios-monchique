@@ -1,0 +1,13 @@
+name: incendios-monchique
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - geopandas>=1.0
+  - pyogrio
+  - matplotlib
+  - mapclassify
+  - folium
+  - contextily
+  - jupyterlab
+  - pip

@@ -268,7 +268,7 @@ Descarrega tudo para `data/raw/`. Saber encontrar estes dados também faz parte 
 | Dados | Onde | O que descarregar |
 | --- | --- | --- |
 | CAOP (limites administrativos) | [DGT – CAOP](https://www.dgterritorio.gov.pt/cartografia/cartografia-tematica/caop) | A versão mais recente para Portugal Continental, em GeoPackage (.gpkg) |
-| Áreas ardidas | [Geocatálogo do ICNF](https://geocatalogo.icnf.pt/) | Procura "áreas ardidas" ou "territórios ardidos". Descarrega os anos de 2003 e 2018 (os grandes incêndios de Monchique) e, se possível, a série completa |
+| Áreas ardidas | [ICNF – Áreas ardidas (metadados)](https://geocatalogo.icnf.pt/metadados/area_ardida.html) | A série completa, 20 ficheiros `.zip`: `https://si.icnf.pt/shp/ardida_1975_1989`, `…_1990_1999`, `…_2000_2008` (inclui 2003) e um por ano de `…_2009` a `…_2025` (inclui 2018). Guarda-os, sem descompactar, em `data/raw/ardidas/`. A lista completa de links está no início do `02_areas_ardidas.ipynb` |
 | BGRI 2021 (Censos) | [INE – download da BGRI 2021](http://mapas.ine.pt/download/index2021.phtml) | O ficheiro do município de Monchique (o código deverá ser 0809, mas confirma na página) |
 | COS2023 (uso e ocupação do solo) | [SNIG – DGT](https://snig.dgterritorio.gov.pt/) | Procura "COS2023". O ficheiro nacional é grande; só vais precisar dele na etapa 4 |
 
